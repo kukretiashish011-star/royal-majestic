@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Royal Majestic</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #fafafa;
+      color: #111;
+    }
+
+    /* HEADER */
+    .header {
+      background: #000;
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+
+    .header img {
+      width: 180px;
+      max-width: 90%;
+      border-radius: 18px;
+      margin-bottom: 12px;
+    }
+
+    .brand {
+      font-size: 34px;
+      font-weight: bold;
+      letter-spacing: 2px;
+    }
+
+    .tagline {
+      margin-top: 8px;
+      font-size: 16px;
+      color: #f5d27a;
+    }
+
+    /* NAVBAR */
+    .nav {
+      display: flex;
+      justify-content: center;
+      gap: 25px;
+      background: white;
+      padding: 14px;
+      border-bottom: 1px solid #eee;
+      flex-wrap: wrap;
+    }
+
+    .nav a {
+      text-decoration: none;
+      color: #111;
+      font-weight: bold;
+      font-size: 14px;
+    }
+
+    /* HERO */
+    .hero {
+      height: 320px;
+      background: url('https://images.unsplash.com/photo-1505693416388-ac5ce068fe85') center/cover;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      color: white;
+      padding: 20px;
+    }
+
+    .hero h1 {
+      font-size: 36px;
+      margin-bottom: 10px;
+    }
+
+    .hero p {
+      font-size: 18px;
+    }
+
+    /* PRODUCTS */
+    .section-title {
+      text-align: center;
+      margin: 35px 0 15px;
+      font-size: 28px;
+    }
+
+    .products {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+      padding: 20px;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    .card {
+      background: white;
+      border-radius: 14px;
+      overflow: hidden;
+      box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+      text-align: center;
+      padding-bottom: 15px;
+    }
+
+    .card img {
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+    }
+
+    .card h3 {
+      margin: 15px 0 8px;
+    }
+
+    .price {
+      font-size: 18px;
+      font-weight: bold;
+      margin-bottom: 12px;
+    }
+
+    .btn {
+      background: black;
+      color: white;
+      border: none;
+      padding: 10px 18px;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+
+    /* FOOTER */
+    .footer {
+      margin-top: 40px;
+      background: #000;
+      color: white;
+      text-align: center;
+      padding: 25px;
+    }
+
+    @media(max-width: 600px) {
+      .hero h1 {
+        font-size: 28px;
+      }
+
+      .brand {
+        font-size: 28px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="header">
+    <img src="your-logo-image.jpg" alt="Royal Majestic Logo">
+    <div class="brand">ROYAL MAJESTIC</div>
+    <div class="tagline">Where Comfort Feels Royal 👑</div>
+  </div>
+
+  <div class="nav">
+    <a href="#">HOME</a>
+    <a href="#">PRODUCTS</a>
+    <a href="#">ABOUT</a>
+    <a href="#">CONTACT</a>
+  </div>
+
+  <div class="hero">
+    <div>
+      <h1>Luxury Home Furnishing</h1>
+      <p>Premium Bedsheets • Pillows • Doormats • Comfort Collection</p>
+    </div>
+  </div>
+
+  <h2 class="section-title">Featured Products</h2>
+
+  <div class="products">
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7" alt="Bedsheet">
+      <h3>Premium Bedsheet</h3>
+      <div class="price">₹799</div>
+      <button class="btn">Shop Now</button>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85" alt="Pillow">
+      <h3>Luxury Pillow Set</h3>
+      <div class="price">₹999</div>
+      <button class="btn">Shop Now</button>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1616627981382-3a0b4b0c7b47" alt="Doormat">
+      <h3>Royal Doormat</h3>
+      <div class="price">₹499</div>
+      <button class="btn">Shop Now</button>
+    </div>
+  </div>
+
+    <div style="max-width:1000px; margin:40px auto; padding:20px; background:#fff; border-radius:14px; box-shadow:0 6px 18px rgba(0,0,0,0.08);">
+    <h2 style="text-align:center; margin-bottom:20px;">Admin Panel</h2>
+
+    <div style="margin-bottom:20px;">
+      <input id="adminPass" type="password" placeholder="Enter Admin Password" style="width:100%; padding:12px; border:1px solid #ddd; border-radius:8px; margin-bottom:10px;">
+      <button class="btn" onclick="loginAdmin()">Login</button>
+    </div>
+
+    <div id="adminSection" style="display:none;">
+      <h3 style="margin-bottom:15px;">Add New Product</h3>
+      <input id="pname" placeholder="Product Name" style="width:100%; padding:12px; border:1px solid #ddd; border-radius:8px; margin-bottom:10px;">
+      <input id="pprice" placeholder="Product Price" style="width:100%; padding:12px; border:1px solid #ddd; border-radius:8px; margin-bottom:10px;">
+      <input id="pimg" placeholder="Product Image URL" style="width:100%; padding:12px; border:1px solid #ddd; border-radius:8px; margin-bottom:10px;">
+      <button class="btn" onclick="addProduct()">Add Product</button>
+    </div>
+  </div>
+
+  <script>
+    function loginAdmin(){
+      const pass = document.getElementById('adminPass').value;
+      if(pass === 'admin123'){
+        document.getElementById('adminSection').style.display = 'block';
+        alert('Admin Login Successful');
+      } else {
+        alert('Wrong Password');
+      }
+    }
+
+    function addProduct(){
+      const name = document.getElementById('pname').value;
+      const price = document.getElementById('pprice').value;
+      const img = document.getElementById('pimg').value;
+
+      if(!name || !price || !img){
+        alert('Please fill all fields');
+        return;
+      }
+
+      alert('Product Added: ' + name);
+    }
+  </script>
+
+  <div class="footer">
+    © 2026 Royal Majestic | Premium Comfort Brand
+  </div>
+
+</body>
+</html>
